@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Quantize Model</title>
+</head>
+
+<body>
+
+<h2>Select Device</h2>
+
+<select id="device">
+
+<option value="raspberry_pi">Raspberry Pi</option>
+<option value="jetson_nano">Jetson Nano</option>
+<option value="cpu">CPU</option>
+
+</select>
+
+<br><br>
+
+<input type="text" id="filename" placeholder="Uploaded model filename">
+
+<br><br>
+
+<button onclick="startQuantization()">Start Quantization</button>
+
+<br><br>
+
+<a href="/download">Next → Download</a>
+
+<script src="../js/quantize.js"></script>
+
+</body>
+</html>
